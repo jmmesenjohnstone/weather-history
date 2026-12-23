@@ -2815,6 +2815,18 @@
       "tempmax": 45.5,
       "tempmin": 24.2,
       "precip": 0
+    },
+    "2026-12-22": {
+      "temp": 59.6,
+      "tempmax": 64.7,
+      "tempmin": 55.5,
+      "precip": 0
+    },
+    "2025-12-22": {
+      "temp": 41.3,
+      "tempmax": 55.4,
+      "tempmin": 26.5,
+      "precip": 0
     }
   },
   "65202": {
@@ -4532,6 +4544,18 @@
       "temp": 35.5,
       "tempmax": 48.4,
       "tempmin": 24.0,
+      "precip": 0
+    },
+    "2026-12-22": {
+      "temp": 61.5,
+      "tempmax": 68.1,
+      "tempmin": 57.7,
+      "precip": 0
+    },
+    "2025-12-22": {
+      "temp": 45.7,
+      "tempmax": 59.5,
+      "tempmin": 33.7,
       "precip": 0
     }
   },
@@ -6251,6 +6275,18 @@
       "tempmax": 48.6,
       "tempmin": 36.0,
       "precip": 0
+    },
+    "2026-12-22": {
+      "temp": 55.5,
+      "tempmax": 62.1,
+      "tempmin": 50.5,
+      "precip": 0.044
+    },
+    "2025-12-22": {
+      "temp": 45.1,
+      "tempmax": 58.2,
+      "tempmin": 29.7,
+      "precip": 0
     }
   },
   "62234": {
@@ -7968,6 +8004,18 @@
       "temp": 33.5,
       "tempmax": 45.0,
       "tempmin": 24.7,
+      "precip": 0
+    },
+    "2026-12-22": {
+      "temp": 58.0,
+      "tempmax": 61.3,
+      "tempmin": 53.9,
+      "precip": 0
+    },
+    "2025-12-22": {
+      "temp": 40.2,
+      "tempmax": 53.8,
+      "tempmin": 25.2,
       "precip": 0
     }
   }
